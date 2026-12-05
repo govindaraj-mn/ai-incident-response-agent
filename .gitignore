@@ -7,6 +7,3 @@ data/
 .pytest_cache/
 .DS_Store
 
-# Private assignment material: never publish
-assignment-evidence*/
-*.zip
