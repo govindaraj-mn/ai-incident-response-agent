@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+*.db
+.pytest_cache/
+.DS_Store
+
+# Private assignment material: never publish
+assignment-evidence*/
+*.zip
